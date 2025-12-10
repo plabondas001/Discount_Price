@@ -9,3 +9,8 @@ let shirtPrice = shirt - shirtDiscount;
 // discount price of pent 
 let pentDiscount = pent * 15 / 100;
 let pentPrice = pent - pentDiscount;
+
+// discount price of tShirt
+let tShirtDiscount = tShirt * 5 / 100;
+let tShirtPrice = tShirt - tShirtDiscount;
+console.log(tShirtPrice);
